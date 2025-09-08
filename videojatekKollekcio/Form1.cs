@@ -53,20 +53,21 @@ namespace videojatekKollekcio
 
             if (textBox3.Text.Length == 0)
             {
-                MessageBox.Show("Nincs megadva fejlesztõ a kereséshez!", "Hiba", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Nincs megadva fejlesztõ kereséshez!" , "Hiba" , MessageBoxButtons.OK , MessageBoxIcon.Error);
             }
+
 
             foreach (Jatek elem in jatekPeldanyok)
             {
-                if (elem.Fejleszto.Equals(textBox3.Text) && elem.Cim.Equals(textBox4.Text) == false)
+            if (elem.Fejleszto.Equals(textBox3.Text) && elem.Cim.Equals(textBox4.Text)==false)
                 {
                     listBox2.Items.Add(elem.Cim);
                 }
             }
 
-            if (textBox3.Text.Length != 0 && listBox2.Items.Count == 0)
+            if (listBox2.Items.Count == 0)
             {
-                MessageBox.Show("Az adott fejlesztõnek nincs több játéka a listában!", "Információ", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Az adaott fejlesztõnek nincs több Játéka!", "Info", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -77,6 +78,5 @@ namespace videojatekKollekcio
     }
 }
 
-//jatekokLista.Add(jatek);
 
 
